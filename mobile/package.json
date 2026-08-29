@@ -1,0 +1,25 @@
+{
+  "name": "elsewhere-mobile",
+  "main": "./src/app.ts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Elsewhere — one financial home, many currencies. NativeScript-Vue client for the Elsewhere API.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "dev:android": "ns run android",
+    "dev:ios": "ns run ios",
+    "preview": "ns preview"
+  },
+  "dependencies": {
+    "@nativescript/core": "^8.8.0",
+    "nativescript-vue": "^3.0.0-rc.3",
+    "pinia": "^2.2.0"
+  },
+  "devDependencies": {
+    "@nativescript/cli": "^8.8.0",
+    "@nativescript/vite": "^5.0.0",
+    "@nativescript/types": "^8.8.0",
+    "typescript": "^5.5.0",
+    "vue": "^3.4.0"
+  }
+}

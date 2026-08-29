@@ -1,0 +1,109 @@
+/* Elsewhere — Midnight + Gold theme (Master Plan §6: serious, premium, calm) */
+
+/* palette */
+.midnight { background-color: #0a1628; }
+.midnight-2 { background-color: #0f2038; }
+.midnight-3 { background-color: #16294a; }
+.gold { color: #c9a96e; }
+.gold-2 { color: #e3c88f; }
+.ivory { color: #f4efe6; }
+.muted { color: #8f9bb3; }
+.pos { color: #3ecf8e; }
+.neg { color: #e05c5c; }
+.warn { color: #d9a441; }
+.unknown { color: #8f9bb3; }
+.bg-pos { background-color: rgba(62, 207, 142, 0.14); }
+.bg-warn { background-color: rgba(217, 164, 65, 0.14); }
+.bg-neg { background-color: rgba(224, 92, 92, 0.14); }
+.bg-unknown { background-color: rgba(143, 155, 179, 0.16); }
+.border-gold { border-color: rgba(201, 169, 110, 0.35); }
+.border-soft { border-color: rgba(201, 169, 110, 0.16); }
+
+/* type scale */
+.h1 { font-size: 30; font-weight: 700; color: #f4efe6; }
+.h2 { font-size: 24; font-weight: 700; color: #f4efe6; }
+.h3 { font-size: 18; font-weight: 700; color: #f4efe6; }
+.title { font-size: 16; font-weight: 700; color: #f4efe6; }
+.body { font-size: 14; color: #f4efe6; }
+.caption { font-size: 11; color: #8f9bb3; }
+.overline { font-size: 10; letter-spacing: 1.4; color: #8f9bb3; }
+.tnum { font-family: monospace; }
+
+/* surfaces */
+.card {
+  background-color: #0f2038;
+  border-radius: 18;
+  border-width: 1;
+  border-color: rgba(201, 169, 110, 0.14);
+  padding: 16;
+}
+.section { padding: 0 20; }
+.page { background-color: #0a1628; }
+.divider { height: 1; background-color: #16294a; }
+
+/* buttons */
+.btn-gold {
+  background-color: #c9a96e;
+  color: #0a1628;
+  font-size: 15;
+  font-weight: 700;
+  border-radius: 14;
+  padding: 16 20;
+  text-align: center;
+}
+.btn-gold:highlighted { background-color: #e3c88f; }
+.btn-ghost {
+  background-color: transparent;
+  color: #e3c88f;
+  font-size: 14;
+  font-weight: 600;
+  border-radius: 14;
+  border-width: 1;
+  border-color: rgba(201, 169, 110, 0.35);
+  padding: 14 20;
+  text-align: center;
+}
+.btn-ghost:highlighted { background-color: rgba(201, 169, 110, 0.12); }
+.btn-danger {
+  background-color: rgba(224, 92, 92, 0.12);
+  color: #e05c5c;
+  font-size: 14;
+  font-weight: 600;
+  border-radius: 14;
+  border-width: 1;
+  border-color: rgba(224, 92, 92, 0.4);
+  padding: 14 20;
+  text-align: center;
+}
+
+/* inputs */
+.input {
+  font-size: 15;
+  color: #f4efe6;
+  placeholder-color: rgba(143, 155, 179, 0.6);
+  background-color: #0b1830;
+  border-radius: 14;
+  border-width: 1;
+  border-color: rgba(201, 169, 110, 0.2);
+  padding: 14 16;
+}
+.input-focus { border-color: #c9a96e; }
+
+.field-label { font-size: 11; color: #8f9bb3; letter-spacing: 1; }
+
+/* status pills (§69: glyph + color, never color-only) */
+.pill { border-radius: 999; border-width: 1; padding: 4 10; font-size: 11; font-weight: 600; }
+.pill-completed { color: #3ecf8e; border-color: rgba(62, 207, 142, 0.35); background-color: rgba(62, 207, 142, 0.1); }
+.pill-processing { color: #d9a441; border-color: rgba(217, 164, 65, 0.35); background-color: rgba(217, 164, 65, 0.1); }
+.pill-unknown { color: #8f9bb3; border-color: rgba(143, 155, 179, 0.35); background-color: rgba(143, 155, 179, 0.12); }
+.pill-failed { color: #e05c5c; border-color: rgba(224, 92, 92, 0.35); background-color: rgba(224, 92, 92, 0.1); }
+
+/* cards visual */
+.card-visual {
+  background-color: #101d33;
+  background-image: linear-gradient(135deg, #16294a 0%, #0f2038 55%, #0a1628 100%);
+  border-radius: 20;
+  border-width: 1;
+  border-color: rgba(201, 169, 110, 0.35);
+  padding: 20;
+}

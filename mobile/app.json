@@ -1,0 +1,6 @@
+{
+  "name": "elsewhere",
+  "appDisplayName": "Elsewhere",
+  "icon": "res://icon",
+  "android": { "v8Flags": ["--expose_gc"] }
+}

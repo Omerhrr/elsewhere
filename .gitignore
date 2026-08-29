@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+.venv/
+
+# builds & caches
+.next/
+out/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+
+# runtime data & secrets
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env
+.env.*
+
+# logs & OS noise
+*.log
+.DS_Store

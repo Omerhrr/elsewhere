@@ -1,0 +1,145 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  /* Elsewhere tokens */
+  --color-midnight: var(--midnight);
+  --color-midnight-2: var(--midnight-2);
+  --color-midnight-3: var(--midnight-3);
+  --color-gold: var(--gold);
+  --color-gold-2: var(--gold-2);
+  --color-ivory: var(--ivory);
+  --color-ink: var(--ink);
+  --color-pos: var(--pos);
+  --color-neg: var(--neg);
+  --color-warn: var(--warn);
+  --color-unknown: var(--unknown);
+  --font-tabular: ui-monospace, "SF Mono", "Geist Mono", monospace;
+}
+
+:root {
+  --radius: 0.875rem;
+  /* Midnight + gold private-bank palette */
+  --midnight: #0a1628;
+  --midnight-2: #0f2038;
+  --midnight-3: #16294a;
+  --gold: #c9a96e;
+  --gold-2: #e3c88f;
+  --ivory: #f4efe6;
+  --ink: #0b1220;
+  --pos: #3ecf8e;
+  --neg: #e05c5c;
+  --warn: #d9a441;
+  --unknown: #8f9bb3;
+
+  --background: oklch(0.145 0.02 260);
+  --foreground: #f4efe6;
+  --card: #0f2038;
+  --card-foreground: #f4efe6;
+  --popover: #0f2038;
+  --popover-foreground: #f4efe6;
+  --primary: #c9a96e;
+  --primary-foreground: #0a1628;
+  --secondary: #16294a;
+  --secondary-foreground: #f4efe6;
+  --muted: #122036;
+  --muted-foreground: #8f9bb3;
+  --accent: #16294a;
+  --accent-foreground: #e3c88f;
+  --destructive: #e05c5c;
+  --border: rgba(201, 169, 110, 0.14);
+  --input: rgba(201, 169, 110, 0.2);
+  --ring: #c9a96e;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #060d1a;
+  color: var(--foreground);
+  font-feature-settings: "tnum" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+.elsewhere-bg {
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(201, 169, 110, 0.09), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(22, 41, 74, 0.55), transparent 55%),
+    linear-gradient(180deg, #0a1628 0%, #060d1a 100%);
+}
+
+/* Slim scrollbars inside phone + panels */
+.slim-scroll::-webkit-scrollbar { width: 4px; height: 4px; }
+.slim-scroll::-webkit-scrollbar-thumb { background: rgba(201,169,110,0.25); border-radius: 9999px; }
+.slim-scroll::-webkit-scrollbar-track { background: transparent; }
+.slim-scroll { scrollbar-width: thin; scrollbar-color: rgba(201,169,110,0.25) transparent; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Tabular numerals for all money */
+.tnum { font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1; }
+
+/* Gold hairline */
+.gold-hairline { border-color: rgba(201, 169, 110, 0.22); }
+
+@keyframes ew-pulse {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+.ew-pulse { animation: ew-pulse 1.6s ease-in-out infinite; }
+
+@keyframes ew-fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.ew-fade-up { animation: ew-fade-up 0.35s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@keyframes ew-sheet-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+.ew-sheet-up { animation: ew-sheet-up 0.28s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+@keyframes ew-spin {
+  to { transform: rotate(360deg); }
+}
+.ew-spin { animation: ew-spin 0.9s linear infinite; }
+
+@keyframes ew-shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.ew-shimmer {
+  background: linear-gradient(90deg, rgba(201,169,110,0.06) 0px, rgba(201,169,110,0.16) 120px, rgba(201,169,110,0.06) 240px);
+  background-size: 800px 100%;
+  animation: ew-shimmer 1.4s linear infinite;
+}
